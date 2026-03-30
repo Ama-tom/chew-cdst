@@ -703,20 +703,6 @@ with T5:
     st.markdown("---")
 
     # ── SOSAS DESCRIPTIVE EVIDENCE ────────────────────────────────────────
-    st.markdown("### SOSAS Dataset Evidence Summary")
-    d1,d2,d3 = st.columns(3)
-
-    with d1:
-        st.markdown("""<div class="tcard"><h3>Mortality Distribution</h3>
-        <div class="vr"><span>Total deaths</span><b>195</b></div>
-        <div class="vr"><span>Home deaths</span><b>83 (42.6%)</b></div>
-        <div class="vr"><span>Facility deaths</span><b>81 (41.5%)</b></div>
-        <div class="vr"><span>U5 deaths</span><b>21 (10.8%)</b></div>
-        <div class="vr"><span>Neonatal deaths</span><b>6 (3.1%)</b></div>
-        <div class="vr"><span>Maternal deaths</span><b style="color:#dc2626">6 (7.8% female)</b></div>
-        <div class="vr"><span>Older adult 50+</span><b>101 (51.8%)</b></div>
-        <div class="vr"><span>Households</span><b>186</b></div>
-        </div>""", unsafe_allow_html=True)
 
     with d2:
         st.markdown("""<div class="tcard"><h3>Regional Findings</h3>
